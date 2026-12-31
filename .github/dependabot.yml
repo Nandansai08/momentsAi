@@ -9,6 +9,12 @@ updates:
       time: "08:00"
       timezone: "America/New_York"
     open-pull-requests-limit: 10
+    # eslint-config-next supports neither yet: typescript-eslint needs TS <6.1, eslint-plugin-react needs ESLint <10
+    ignore:
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "eslint"
+        update-types: ["version-update:semver-major"]
     labels:
       - "chore"
       - "dependencies"
